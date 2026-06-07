@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Best Practices -->
+    <title>WeStay4U | Premium Co-Living & PG Stays for Students & Professionals</title>
+    <meta name="description" content="Welcome to WeStay4U, a modern lifestyle-focused coliving brand. Find premium, fully-managed, and furnished rooms with home-style meals, housekeeping, and vibrant peer spaces. Zero brokerage, infinite comfort.">
+    <meta name="keywords" content="coliving stays, premium PG, student PG, professional coliving, shared accommodation, managed spaces, WeStay4U">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="WeStay4U | Premium Co-Living & PG Stays">
+    <meta property="og:description" content="Discover modern, premium, fully-managed living spaces with high-speed Wi-Fi, laundry, fresh meals, and zero broker fees. Join the WeStay4U community.">
+    <meta property="og:image" content="assets/images/stay_comfort.png">
+    <meta property="og:type" content="website">
+
+    <!-- Stylesheets -->
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- SECTION 1: STICKY HEADER -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#" class="logo" id="logoLink">
+                <img src="assets/images/logo.jpg" alt="WeStay4U Logo" class="brand-logo-img">
+            </a>
+            
+            <nav class="nav" id="navMenu">
+                <a href="#hero" class="nav-link" id="navLinkHome">Home</a>
+                <a href="#why-easy" class="nav-link" id="navLinkWhy">Why Us</a>
+                <a href="#discover" class="nav-link" id="navLinkDiscover">Locations</a>
+                <a href="#testimonials" class="nav-link" id="navLinkReviews">Reviews</a>
+                <a href="#gallery" class="nav-link" id="navLinkGallery">Gallery</a>
+            </nav>
+            
+            <div class="header-cta">
+                <button type="button" class="btn-signin" id="btnSignIn">Sign In</button>
+                <a href="#cta" class="btn btn-primary" id="btnBookNowHeader" style="padding: 12px 24px; font-size: 15px;">Book Now</a>
+            </div>
+            
+            <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION 2: HERO SECTION -->
+        <section class="hero" id="hero" aria-label="Welcome to WeStay4U">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-left reveal active">
+                        <span class="hero-label" id="heroLabel">Redefining Shared Living</span>
+                        <h1 class="hero-heading" id="heroTitle">WeStay4U.<br><span>Your Way.</span></h1>
+                        <p class="hero-sub" id="heroSubtitle">Experience high-quality coliving designed for students and young professionals. Fully managed rooms, healthy meals, and a friendly community starting at transparent monthly prices.</p>
+                        
+                        <!-- Zolostays/Airbnb-inspired Search Bar -->
+                        <div class="search-container" id="heroSearchContainer">
+                            <div class="search-field">
+                                <svg class="search-icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                </svg>
+                                <input type="text" id="heroSearchInput" placeholder="Enter city, university, or neighborhood...">
+                            </div>
+                            <button type="button" class="btn-nearme" id="heroNearMeBtn">Near Me</button>
+                        </div>
+                        
+                        <a href="#discover" class="btn btn-primary hero-cta-btn" id="heroCtaBtn">Explore Rooms</a>
+                    </div>
+                    
+                    <div class="hero-right">
+                        <div class="hero-bg-shape" id="heroBgShape">
+                            <img src="assets/images/hero_professionals_transparent.png" alt="Happy couple sitting on a modern yellow sofa holding mugs" class="hero-cutout-img" id="heroCutoutImg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: COLLEGE SLIDER -->
+        <section class="city-selector" id="citySelector" aria-label="Colleges We Serve">
+            <div class="container">
+                <!-- COLLEGE SLIDER (Nested inside city-selector container) -->
+                <div class="college-slider-wrapper reveal" id="collegeSlider">
+
+                    <div class="college-slider-container">
+                        <!-- Left Arrow -->
+                        <button class="college-arrow-float prev" id="collegeArrowLeft" aria-label="Previous college">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                        </button>
+                        
+                        <!-- Right Arrow -->
+                        <button class="college-arrow-float next" id="collegeArrowRight" aria-label="Next college">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                        </button>
+
+                        <div class="college-track-outer" id="collegeTrackOuter">
+                            <div class="college-track" id="collegeTrack">
+
+                                <!-- Card 1: GITAM University -->
+                                <div class="college-card" id="collegeCardGitam">
+                                    <div class="college-bg" style="background-image: url('assets/images/gitam_university.jpg');"></div>
+                                    <div class="college-overlay"></div>
+                                    <div class="college-content">
+                                        <span class="college-tag">University Partner</span>
+                                        <h3 class="college-name">GITAM University</h3>
+                                        <p class="college-sub">Visakhapatnam, Andhra Pradesh</p>
+                                        <div class="college-badge">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                                            <span>WeStay4U PG within 1 km</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 2: AMITY University -->
+                                <div class="college-card" id="collegeCardAmity">
+                                    <div class="college-bg" style="background-image: url('assets/images/amity_university.jpg');"></div>
+                                    <div class="college-overlay"></div>
+                                    <div class="college-content">
+                                        <span class="college-tag">University Partner</span>
+                                        <h3 class="college-name">Amity University</h3>
+                                        <p class="college-sub">Noida, Uttar Pradesh</p>
+                                        <div class="college-badge">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                                            <span>WeStay4U PG within 1 km</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dot Indicators -->
+                    <div class="college-dots" id="collegeDots">
+                        <button class="college-dot active" aria-label="Slide 1"></button>
+                        <button class="college-dot" aria-label="Slide 2"></button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: FIND EASY -->
+        <section class="section lifestyle-section find-easy" id="why-easy" aria-label="Find stays easily">
+            <div class="container lifestyle-grid">
+                <div class="lifestyle-visual reveal">
+                    <div class="visual-card-wrap" id="visualCardFind">
+                        <div class="visual-card-shape shape-find"></div>
+                        <div class="visual-card-typo">
+                            <span class="word-large">FIND</span>
+                            <span class="word-small">4U</span>
+                        </div>
+                        <img src="assets/images/binoculars_man_transparent.png" alt="Young professional looking through binoculars finding stays" class="visual-card-img img-find" id="imgFindEasy">
+                    </div>
+                </div>
+                <div class="lifestyle-content reveal">
+                    <h2 class="lifestyle-heading">Easy on the pocket,<br><span>Easy on the mind.</span></h2>
+                    
+                    <div class="lifestyle-features-grid find-easy-features">
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Fully Furnished Homes</span>
+                        </div>
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Loaded Amenities</span>
+                        </div>
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>App Based Search</span>
+                        </div>
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>WhatsApp Video Tour</span>
+                        </div>
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Zero Brokerage</span>
+                        </div>
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>One Month Deposit</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: STAY EASY -->
+        <section class="section lifestyle-section stay-easy" aria-label="Stay comfortably">
+            <div class="container lifestyle-grid stay-reversed">
+                <div class="lifestyle-content reveal">
+                    <h2 class="lifestyle-heading">Perfect for working,<br><span>More so for unwinding after.</span></h2>
+                    
+                    <div class="lifestyle-features-grid">
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Thoughtful Facilities</span>
+                        </div>
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>App Based Issue Resolution</span>
+                        </div>
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>24x7 Assistance</span>
+                        </div>
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Zero Brokerage</span>
+                        </div>
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>One Month Deposit</span>
+                        </div>
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>WhatsApp Video Tour</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lifestyle-visual reveal">
+                    <div class="visual-card-wrap" id="visualCardStay">
+                        <div class="visual-card-shape shape-stay"></div>
+                        <div class="visual-card-typo">
+                            <span class="word-large">STAY</span>
+                            <span class="word-small">4U</span>
+                        </div>
+                        <img src="assets/images/relaxed_resident_transparent.png" alt="Relaxed resident sitting comfortably on a stool" class="visual-card-img img-stay" id="imgWeStay4U">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: BOND EASY -->
+        <section class="section lifestyle-section bond-easy" aria-label="Bond with community">
+            <div class="container lifestyle-grid">
+                <div class="lifestyle-visual reveal">
+                    <div class="visual-card-wrap" id="visualCardBond">
+                        <div class="visual-card-shape shape-bond"></div>
+                        <div class="visual-card-typo">
+                            <span class="word-large">BOND</span>
+                            <span class="word-small">4U</span>
+                        </div>
+                        <img src="assets/images/friends_social_transparent.png" alt="Happy friends celebrating and laughing together" class="visual-card-img img-bond" id="imgBondEasy">
+                    </div>
+                </div>
+                <div class="lifestyle-content reveal">
+                    <h2 class="lifestyle-heading">Join & vibe<br><span>with a vibrant colourful community.</span></h2>
+                    
+                    <div class="lifestyle-features-grid">
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Choose Your Coliving Mates</span>
+                        </div>
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Social Calendar</span>
+                        </div>
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Events & Pop Ups</span>
+                        </div>
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Network & Collaborate</span>
+                        </div>
+                        <div class="lifestyle-feature-item">
+                            <span class="lifestyle-feature-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Get Mentored</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: TRUST METRICS -->
+        <section class="metrics" id="metrics" aria-label="WeStay4U trust statistics">
+            <div class="container">
+                <div class="metrics-grid">
+                    <div class="metric-item">
+                        <span class="metric-number" id="residentsCount" data-target="50000">0</span>
+                        <span class="metric-label">Residents Housed</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-number" id="propertiesCount" data-target="450">0</span>
+                        <span class="metric-label">Premium Properties</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-number" id="citiesCount" data-target="10">0</span>
+                        <span class="metric-label">Cities Reached</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8: AREA DISCOVERY -->
+        <section class="section discovery" id="discover" aria-label="Explore properties in Bangalore and other cities">
+            <div class="container discovery-container">
+                <div class="section-header reveal">
+                    <span class="section-label">Explore Hubs</span>
+                    <h2 class="section-title">Discover Our Properties</h2>
+                    <p class="section-sub">Browse curated locations featuring stylish accommodations close to major tech parks, colleges, and transit links.</p>
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="slider-btn-circle" id="slidePrevBtn" aria-label="Previous properties">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    </button>
+                    <button class="slider-btn-circle" id="slideNextBtn" aria-label="Next properties">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </button>
+                </div>
+
+                <div class="property-slider-wrapper" id="propertySlider">
+                    <div class="property-slider-track" id="propertySliderTrack">
+                        <div class="property-card-inline" id="propCardInline1">
+                            <div class="card-slideshow">
+                                <img src="assets/images/prop_discovery_1.jpg" alt="Premium Room interior in Koramangala" class="slide active">
+                                <img src="assets/images/prop_discovery_1_slide2.png" alt="Premium Room interior in Koramangala - view 2" class="slide">
+                                <img src="assets/images/prop_discovery_1_slide3.png" alt="Premium Room interior in Koramangala - view 3" class="slide">
+                            </div>
+                            <div class="property-card-overlay">
+                                <span class="property-area-name">Koramangala, BLR</span>
+                            </div>
+                        </div>
+                        <div class="property-card-inline" id="propCardInline2">
+                            <div class="card-slideshow">
+                                <img src="assets/images/prop_discovery_2.png" alt="Stylish room in Indiranagar" class="slide active">
+                                <img src="assets/images/prop_discovery_2_slide2.png" alt="Stylish room in Indiranagar - view 2" class="slide">
+                            </div>
+                            <div class="property-card-overlay">
+                                <span class="property-area-name">Indiranagar, BLR</span>
+                            </div>
+                        </div>
+                        <div class="property-card-inline" id="propCardInline3">
+                            <div class="card-slideshow">
+                                <img src="assets/images/prop_discovery_3.png" alt="Modern double sharing room in Gachibowli" class="slide active">
+                                <img src="assets/images/prop_discovery_3_slide2.png" alt="Modern double sharing room in Gachibowli - view 2" class="slide">
+                                <img src="assets/images/prop_discovery_3_slide3.png" alt="Modern double sharing room in Gachibowli - view 3" class="slide">
+                            </div>
+                            <div class="property-card-overlay">
+                                <span class="property-area-name">Gachibowli, HYD</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8B: LONG-TERM STAY PACKAGES -->
+        <section class="section lts-section" id="long-term-stays" aria-label="Long-Term Stay Packages">
+            <div class="container">
+
+                <!-- Section Header -->
+                <div class="section-header lts-header reveal" id="ltsHeader">
+                    <span class="section-label">Safe Stay. Strong Future.</span>
+                    <h2 class="section-title">Long-Term Stay. <span class="lts-gold">Zero Worries.</span></h2>
+                    <p class="section-sub">WeStay4U provides verified PG accommodations with food, Wi-Fi, safety, housekeeping, and student support, allowing students to focus entirely on academics while giving parents complete peace of mind.</p>
+                </div>
+
+                <!-- Pricing Cards Grid (3 Columns) -->
+                <div class="lts-cards-grid reveal" id="ltsPricingGrid">
+
+                    <!-- Card 1: 2 Year Package (Highlighted as Best Value Plan) -->
+                    <div class="lts-card lts-card-featured" id="ltsCard2yr" aria-label="2 Years Package">
+                        <div class="lts-badge-popular">Best Value Plan</div>
+                        <div class="lts-card-header">
+                            <span class="lts-duration-label">2 Years Package</span>
+                            <span class="lts-months">24 Months</span>
+                        </div>
+                        <div class="lts-price-block">
+                            <span class="lts-currency">₹</span>
+                            <span class="lts-price" id="ltsPrice2yr" data-target="159000">1,59,000</span>
+                            <span class="lts-price-unit">total package</span>
+                        </div>
+                        <div class="lts-monthly">
+                            <span class="lts-monthly-val">₹6,625</span>
+                            <span class="lts-monthly-label">/ month equivalent</span>
+                        </div>
+                        <p class="lts-card-description">Perfect for two-year master's programs or diploma students seeking absolute cost stability.</p>
+                        <a href="#cta" class="lts-cta-btn lts-cta-gold" id="ltsCta2yr">Book Now</a>
+                    </div>
+
+                    <!-- Card 2: 3 Year Package -->
+                    <div class="lts-card lts-card-light" id="ltsCard3yr" aria-label="3 Years Package">
+                        <div class="lts-card-header">
+                            <span class="lts-duration-label lts-duration-navy">3 Years Package</span>
+                            <span class="lts-months lts-months-navy">36 Months</span>
+                        </div>
+                        <div class="lts-price-block">
+                            <span class="lts-currency lts-currency-navy">₹</span>
+                            <span class="lts-price lts-price-navy" id="ltsPrice3yr" data-target="219000">2,19,000</span>
+                            <span class="lts-price-unit lts-price-unit-navy">total package</span>
+                        </div>
+                        <div class="lts-monthly lts-monthly-navy">
+                            <span class="lts-monthly-val">₹6,083</span>
+                            <span class="lts-monthly-label">/ month equivalent</span>
+                        </div>
+                        <p class="lts-card-description lts-desc-navy">The standard plan for undergraduate programs. Zero relocation hassle during college years.</p>
+                        <a href="#cta" class="lts-cta-btn lts-cta-navy" id="ltsCta3yr">Book Now</a>
+                    </div>
+
+                    <!-- Card 3: 4 Year Package -->
+                    <div class="lts-card lts-card-light" id="ltsCard4yr" aria-label="4 Years Package">
+                        <div class="lts-card-header">
+                            <span class="lts-duration-label lts-duration-navy">4 Years Package</span>
+                            <span class="lts-months lts-months-navy">48 Months</span>
+                        </div>
+                        <div class="lts-price-block">
+                            <span class="lts-currency lts-currency-navy">₹</span>
+                            <span class="lts-price lts-price-navy" id="ltsPrice4yr" data-target="259000">2,59,000</span>
+                            <span class="lts-price-unit lts-price-unit-navy">total package</span>
+                        </div>
+                        <div class="lts-monthly lts-monthly-navy">
+                            <span class="lts-monthly-val">₹5,396</span>
+                            <span class="lts-monthly-label">/ month equivalent</span>
+                        </div>
+                        <p class="lts-card-description lts-desc-navy">Maximum lock-in savings for engineering, medical, or dual-degree students. Best protection against inflation.</p>
+                        <a href="#cta" class="lts-cta-btn lts-cta-navy" id="ltsCta4yr">Book Now</a>
+                    </div>
+
+                </div>
+
+                <!-- Why Choose WeStay4U Checklist Section -->
+                <div class="lts-why-us reveal" id="ltsWhyUs">
+                    <h3 class="lts-why-heading">Why Choose WeStay4U?</h3>
+                    <div class="lts-benefits-grid">
+                        <div class="lts-benefit-item">
+                            <span class="lts-check-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <div class="lts-benefit-text">
+                                <strong>Assured Stay for Entire Duration</strong>
+                                <span>No yearly room hunting, packing, or moving hassles. Lock in your room for up to 4 years.</span>
+                            </div>
+                        </div>
+                        <div class="lts-benefit-item">
+                            <span class="lts-check-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <div class="lts-benefit-text">
+                                <strong>Premium Rooms Near College Hubs</strong>
+                                <span>Save commute time and stay close to major universities and tech hubs with fully furnished spaces.</span>
+                            </div>
+                        </div>
+                        <div class="lts-benefit-item">
+                            <span class="lts-check-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <div class="lts-benefit-text">
+                                <strong>100% Home-Style Nutritious Food</strong>
+                                <span>Delicious and hygienic meals prepared daily. Balanced diet custom-tailored for young students.</span>
+                            </div>
+                        </div>
+                        <div class="lts-benefit-item">
+                            <span class="lts-check-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <div class="lts-benefit-text">
+                                <strong>High-Speed Wi-Fi, Laundry & Housekeeping</strong>
+                                <span>Enjoy daily housekeeping, professional laundry services, and high-speed internet for studies and entertainment.</span>
+                            </div>
+                        </div>
+                        <div class="lts-benefit-item">
+                            <span class="lts-check-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <div class="lts-benefit-text">
+                                <strong>24/7 Security, Wardens & Biometric Access</strong>
+                                <span>State-of-the-art surveillance, professional hostel wardens, and biometric doors ensure absolute safety.</span>
+                            </div>
+                        </div>
+                        <div class="lts-benefit-item">
+                            <span class="lts-check-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <div class="lts-benefit-text">
+                                <strong>Dedicated Parent Support Line & Updates</strong>
+                                <span>Peace of mind for parents with real-time app notifications, regular updates, and a direct hotline.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reassurance Banner with Savings Badge -->
+                <div class="lts-banner reveal" id="ltsBanner">
+                    <div class="lts-banner-content">
+                        <div class="lts-savings-badge">
+                            <span class="lts-savings-icon">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            </span>
+                            Parent Peace of Mind Guarantee
+                        </div>
+                        <h3 class="lts-banner-heading">Focus on your studies,<br><span>we take care of your stay.</span></h3>
+                        <p class="lts-banner-sub">Protect your child's college journey against yearly rent inflation. Lock in our premium all-inclusive plans and save up to ₹1.2 Lakhs in lifetime expenses!</p>
+                    </div>
+                    <div class="lts-banner-deco" aria-hidden="true">
+                        <div class="lts-deco-circle lts-deco-c1"></div>
+                        <div class="lts-deco-circle lts-deco-c2"></div>
+                        <div class="lts-deco-circle lts-deco-c3"></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section testimonials" id="testimonials" aria-label="Resident testimonials">
+            <div class="container">
+                <div class="testimonials-grid">
+                    <div class="testimonials-left reveal">
+                        <span class="section-label">Reviews</span>
+                        <h2 class="section-title">Loved by Thousands</h2>
+                        <p class="section-sub">Here is what our happy students and young working professionals say about their WeStay4U living experience.</p>
+                    </div>
+                    
+                    <div class="testimonials-layout reveal" id="testimonialsLayout">
+                        <div class="floating-test-card test-card-blue" id="testCard1">
+                            <p class="test-text">"WeStay4U made moving to Bangalore completely seamless. The home-style food is amazing, high speed internet is extremely reliable, and matching roommates was instant!"</p>
+                            <div class="test-author-info">
+                                <span class="test-name">Aarav Mehta</span>
+                                <span class="test-role">Software Engineer, Indiranagar</span>
+                            </div>
+                        </div>
+                        <div class="floating-test-card test-card-pink" id="testCard2">
+                            <p class="test-text">"I love the community meetups and lounge areas here. From weekend table tennis Tournaments to movie nights, there's never a boring weekend."</p>
+                            <div class="test-author-info">
+                                <span class="test-name">Riya Sen</span>
+                                <span class="test-role">UX Designer, HSR Layout</span>
+                            </div>
+                        </div>
+                        <div class="floating-test-card test-card-beige" id="testCard3">
+                            <p class="test-text">"Housekeeping is daily, management solves app requests within 2 hours, and the pricing is fully transparent. Incredible value for premium living."</p>
+                            <div class="test-author-info">
+                                <span class="test-name">Kabir Malhotra</span>
+                                <span class="test-role">Product Analyst, Koramangala</span>
+                            </div>
+                        </div>
+                        <div class="floating-test-card test-card-mint" id="testCard4">
+                            <p class="test-text">"The rooms are exceptionally styled, very spacious, and bright. Feels like staying in a premium lifestyle hotel. Absolutely worth it!"</p>
+                            <div class="test-author-info">
+                                <span class="test-name">Sneha Reddy</span>
+                                <span class="test-role">Student, Gachibowli</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 10: MEDIA SPOTLIGHT -->
+        <section class="spotlight" id="spotlight" aria-label="Media coverage about WeStay4U">
+            <div class="container">
+                <div class="section-header reveal" style="text-align: center; max-width: 100%; margin-bottom: 32px;">
+                    <span class="section-label">In the Press</span>
+                    <h2 class="section-title" style="font-size: 32px;">WeStay4U in the Spotlight</h2>
+                </div>
+                <div class="spotlight-logos" id="spotlightLogos">
+                    <div class="media-logo-wrap">
+                        <span class="media-logo-text">Economic Times</span>
+                    </div>
+                    <div class="media-logo-wrap">
+                        <span class="media-logo-text">Forbes India</span>
+                    </div>
+                    <div class="media-logo-wrap">
+                        <span class="media-logo-text">YourStory</span>
+                    </div>
+                    <div class="media-logo-wrap">
+                        <span class="media-logo-text">Business Standard</span>
+                    </div>
+                    <div class="media-logo-wrap">
+                        <span class="media-logo-text">Financial Express</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 11: INSTAGRAM GALLERY -->
+        <section class="section gallery" id="gallery" aria-label="Image gallery of WeStay4U spaces">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-label">Social Feed</span>
+                    <h2 class="section-title">It's All Happening Here</h2>
+                    <p class="section-sub">Take a visual tour inside our spaces, designer common areas, and community hangouts.</p>
+                </div>
+                
+                <div class="gallery-grid reveal" id="galleryGrid">
+                    <div class="gallery-item g-item-1" id="galleryItem1">
+                        <img src="assets/images/stay_comfort.png" alt="Stylishly organized coliving bedroom space at WeStay4U">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-hover-icon" aria-hidden="true">🔍</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item g-item-2" id="galleryItem2">
+                        <img src="assets/images/hero2.png" alt="A modern shared workspace setup with plants">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-hover-icon" aria-hidden="true">🔍</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item g-item-3" id="galleryItem3">
+                        <img src="assets/images/hero_professionals_transparent.png" alt="Happy couple sitting together on a modern yellow sofa in a lounge">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-hover-icon" aria-hidden="true">🔍</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item g-item-4" id="galleryItem4">
+                        <img src="assets/images/hero3.png" alt="Clean dining area with chic wooden table and chairs">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-hover-icon" aria-hidden="true">🔍</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 12: FINAL CTA -->
+        <section class="final-cta" id="cta" aria-label="Book your stay">
+            <div class="container">
+                <div class="cta-card reveal" id="finalCtaCard">
+                    <h2 class="cta-heading" id="ctaTitle">Ready to Live Smarter?</h2>
+                    <p class="cta-subtext" id="ctaSubtitle">Join thousands of students and working professionals who have upgraded to premium managed living with WeStay4U. Secure your space today.</p>
+                    <div class="cta-buttons">
+                        <a href="#discover" class="btn cta-btn-white" id="ctaBtnExplore">Explore Rooms</a>
+                        <a href="https://wa.me/919121936522?text=Hi%20WeStay4U%21%20I%20would%20like%20to%20schedule%20a%20visit." class="btn cta-btn-outline" target="_blank" rel="noopener noreferrer" id="ctaBtnSchedule">Schedule Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- SECTION 13: MEGA FOOTER -->
+    <footer class="footer" id="footer" aria-label="Footer Navigation">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand-col" id="footerBrandCol">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.jpg" alt="WeStay4U Logo" class="brand-logo-img">
+                    </div>
+                    <p class="footer-desc">Redefining co-living and student housing for the modern generation. Fully managed, beautiful homes with premium amenities.</p>
+                    <div class="footer-socials" id="footerSocialLinks">
+                        <a href="#" class="social-icon-btn" aria-label="Facebook">FB</a>
+                        <a href="#" class="social-icon-btn" aria-label="Instagram">IG</a>
+                        <a href="#" class="social-icon-btn" aria-label="Twitter">TW</a>
+                        <a href="#" class="social-icon-btn" aria-label="LinkedIn">LN</a>
+                    </div>
+                </div>
+                
+                <div class="footer-column" id="footerColCompany">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column" id="footerColCities">
+                    <h4>Locations</h4>
+                    <ul>
+                        <li><a href="#discover">Bangalore</a></li>
+                        <li><a href="#discover">Hyderabad</a></li>
+                        <li><a href="#discover">Pune</a></li>
+                        <li><a href="#discover">Delhi NCR</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column" id="footerColAmenities">
+                    <h4>Amenities</h4>
+                    <ul>
+                        <li><a href="#">Fresh Meals</a></li>
+                        <li><a href="#">Housekeeping</a></li>
+                        <li><a href="#">High Speed Wi-Fi</a></li>
+                        <li><a href="#">Smart Safety</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column" id="footerColSupport">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom" id="footerBottomRow">
+                <span>© 2026 WeStay4U Living Spaces Pvt. Ltd. All rights reserved.</span>
+                <span>Designed with ❤️ for premium modern coliving.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
